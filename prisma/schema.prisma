@@ -134,7 +134,10 @@ model DoctorsApplication {
   school        String
   hospital      String
   education     String?
-  expertise     Expertise[]
+  expertise     Expertise[]        
+  description   String?
+  rating        Float              @default(0)
+  patientsCount Int                @default(0)
   status        VerificationStatus @default(PENDING)
   reviewedAt    DateTime?
   createdAt     DateTime           @default(now())
