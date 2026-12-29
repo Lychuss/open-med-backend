@@ -1,5 +1,5 @@
 import { username } from "better-auth/plugins";
-import { app } from "../app";
+import { app } from "../app.ts";
 import dotenv from "dotenv";
 import { createServer } from "http";
 import { Server } from "socket.io";
