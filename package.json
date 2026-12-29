@@ -22,7 +22,7 @@
     "dev": "tsx watch src/server.ts",
     "build": "prisma generate && tsc",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
-    "start": "node dist/server.js"
+    "start": "node src/server.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
